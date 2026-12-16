@@ -18,7 +18,7 @@ Plain-English-Translator/
 ├── README.md                  # Project documentation and usage guide
 ├── CONTRIBUTING.md            # Contribution guidelines (terms, patterns, red flags)
 ├── METHOD.md                  # Audit log: hypotheses tested, what was falsified, open unknowns
-├── LICENSE                    # MIT License
+├── LICENSE                    # CC0 1.0 Universal
 ├── .flake8                    # Lint config (excludes legacy/)
 ├── .gitignore                 # Git ignore rules
 ├── tests/
